@@ -206,7 +206,7 @@ export default function Home() {
                     fontFamily: 'JetBrains Mono, monospace',
                     padding: { top: 24, bottom: 24 },
                     readOnly: true,
-                    backgroundColor: '#0F172A',
+                
                     lineHeight: 1.6,
                     fontLigatures: true,
                     renderLineHighlight: "none"
